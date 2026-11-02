@@ -2,48 +2,43 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width" initial-scale="1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="bi.css">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
          <title>EDUCATION</title>
     </head>
     <body>
         <!-- navigation bar -->
-        <nav class="navbar navbar-expand-lg bg-dark fixed-top">
-            <div class="container-fluid ps-5">
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg bg-danger fixed-top pe-5">
+              <a class="navbar-brand fw-bold text-warning ms-4">Green Valley Academy</a>
               <button
-                class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#mainNavbar"
-                aria-control="mainNavbar"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-              </button>
-
-                <a class="navbar-brand fw-bold text-warning">Green Valley Academy</a>
-            </div>
-
-            <div class="collapse navbar-collapse pe-5" id="mainNavbar">
-                <ul class="navbar-nav">
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mainNavbar">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link active text-white" href="bi.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
                     <li class="nav-item"><a class="nav-link text-white" href="#programs">Programs</a></li>
                     <li class="nav-item"><a class="nav-link text-white" href="contacts.html">Contact</a></li>
-    
-                    <li class="nav-item dropdown">
-                        <a class="nav-link text-white dropdown-toggle" data-bs-toggle="dropdown">More</a>
+                    
+                    <li class="nav-item dropdown"><a class="nav-link text-white dropdown-toggle" data-bs-toggle="dropdown">More</a>
                         <ul class="dropdown-menu dropdown-menu-end">
                             <li><a class="dropdown-item" href="admissions.html">Admissions</a></li>
-                            <li><a class="dropdown-item" href="#">News</a></li>
+                            <li><a class="dropdown-item" href="Fees.html">Fees</a></li>
                             <li><a class="dropdown-item" href="Portal.html">Students Portal</a></li>
-                            <li><a class="dropdown-item" href="#faqs">FAQs</a></li>
+                            <li><a class="dropdown-item" href="FAQS.html">FAQs</a></li>
                         </ul>
                     </li>
-              </ul>
+                </ul>
             </div>
         </nav>
+    </div>
 
         <!-- hero section -->
         <div class="hero-image d-flex justify-content-center align-items-center">
@@ -51,7 +46,7 @@
                 <span class="badge bg-danger">Admissions Open</span>
                 <h1 class="display-3 fw-bold text-warning">Learning Today,Leading Tomorrow</h1>
                 <p class="text-white">Green Valley Academy provides quality education,discipline and practical skills for young learners.</p>
-                <a href="#" class="btn btn-success btn-sm">Explore Programs</a>
+                <a href="#programs" class="btn btn-success btn-sm">Explore Programs</a>
             </div>
         </div>
 
@@ -61,11 +56,11 @@
                 <div class="col-md-6 pt-5">
                     <img src="b2im.jpeg" class="img-fluid rounded">
                 </div>
-                <div class="col-md-6">
+                <div class="col-md-6 text-center">
                     <h2 id="about">Green Valley Academy</h2>
                     <p>Green Valley Academy is a modern learning institution focused on academic excellence,creativity, discipline and
                      character development.</p>
-                    <p>Our teachers help students discover their strength throug classroom learning, practical activities, sports and
+                    <p>Our teachers help students discover their strength through classroom learning, practical activities, sports and
                      technology.</p>
                     <a href="#" class="btn btn-success btn-sm">Learn More</a>
                 </div>
@@ -111,7 +106,7 @@
                         <div class="card-body">
                             <h2>Computer Lessons</h2>
                             <p>Students learn basic computer use, typing, internet safety and beginner coding.</p>
-                            <span class="spinner-border spinner-border-sm me-2 text-success"></span>
+                            <div class="spinner-border spinner-border-sm me-2 text-success"></div>
                             <span class="text-muted ms-1">Enrollment ongoing</span>
                         </div>
                     </div>
@@ -120,35 +115,46 @@
         </div>
 
         <!-- carousel -->
-        <div id="schoolCarousel" class="carousel slide carousel-dark" data-bs-ride="carousel">
-                <div class="carousel-inner">
-                    <div class="carousel-item active">
-                        <img src="im1.jpeg" class="d-block w-50 mx-auto" alt="slide 1">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="im2.jpeg" class="d-block w-50 mx-auto" alt="slide 2">
-                    </div>
-                    <div class="carousel-item">
-                        <img src="im3.jpeg" class="d-block w-50 mx-auto" alt="slide 3">
-                    </div>
-                </div>
-        
+         <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div id="schoolCarousel" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner mt-4">
+                                <div class="carousel-item active">
+                                    <img src="im1.jpeg" class="d-block w-100 mx-auto" alt="slide 1">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="im2.jpeg" class="d-block w-100 mx-auto" alt="slide 2">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="im3.jpeg" class="d-block w-100 mx-auto" alt="slide 3">
+                                </div>
+                            </div>
+                    
 
-            <!-- Dots at bottom -->
-            <div class="carousel-indicators">
-                <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="0" class="active"></button>
-                <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="1"></button>
-                <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="2"></button>
+                        <!-- Dots at bottom -->
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="2"></button>
+                        </div>
+
+                        <!-- Arrows at sides - -->
+                        <button class="carousel-control-prev" type="button" data-bs-target="#schoolCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#schoolCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                </div>  
             </div>
-
-            <!-- Arrows at sides - -->
-            <button class="carousel-control-prev" type="button" data-bs-target="#schoolCarousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon"></span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#schoolCarousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon"></span>
-            </button>
-     </div>
+            <div class="col-md-6">
+                <h2 class="text-center pt-5">Learners Experiences</h2>
+                <p>Learners are given opportunity to do internship is different organizations for exposure and experiences.</p>
+            </div>
+        </div>
+    </div>
+    
             
         
 
@@ -192,19 +198,19 @@
                 <h2>Admission Updates</h2>
                 <p>Applications are currently open for sessions and parents are encouraged to contact the institution for guidance</p>
                 
-                <div class="progress mb-2" role="progressbar">
-                    <div class="progress-bar progress-bar-striped" style="width: 20%">20%</div>
+                <div class="progress mb-2">
+                    <div class="progress-bar" style="width:20%">20%</div>
                 </div>
                 <div class="progress mb-2" role="progressbar">
-                    <div class="progress-bar progress-bar-striped" style="width: 50%">50%</div>
+                    <div class="progress-bar" style="width: 50%">50%</div>
                 </div>
                 <div class="progress mb-2" role="progressbar">
-                    <div class="progress-bar progress-bar-striped" style="width: 70%">70%</div>
+                    <div class="progress-bar" style="width: 70%">70%</div>
                 </div>
                 <div class="progress mb-2" role="progressbar">
-                    <div class="progress-bar progress-bar-striped" style="width: 100%">100%</div>
+                    <div class="progress-bar" style="width: 100%">100%</div>
                 </div>
-                <a href="#" class="btn btn-success btn-sm">Apply for Admission</a>
+                <a href="admissions.html" class="btn btn-success btn-sm">Apply for Admission</a>
             </div>
         </div>
 
@@ -239,54 +245,10 @@
               </div>
             </div>
           </div>
-          
             
-        <!-- FAQS Accordion -->
-            <div class="container p-4">
-                <h2 class="text-center text-primary fw-bold mb-4">Frequently Asked Questions</h2>
-                <div class="accordion" id="faqs">
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">When do admissions start</button>
-                        </h2>
-                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
-                            <div class="accordion-body">
-                                Admissions are open from January to December every year.
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- item 2 -->
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">What Sessions do you offer?</button>
-                        </h2>
-                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                            <div class="accordion-body">
-                                We offer Piano session, Guitar sessions and Vocal sessions
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <!-- item 3 -->
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">How can I contact the school</button>
-                        </h2>
-                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                            <div class="accordion-body">
-                                Visit our contact page on the website or call the school office
-                            </div>
-                            
-                        </div>
-                    </div>
-
-                </div>
-            </div>
 
             <!-- off canvas -->
-            <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#demoOffcanvas">
+            <button class="btn btn-primary mb-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#demoOffcanvas">
                 Open Panel
             </button>
 
@@ -313,6 +275,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
     <script>
+
         
     </script>
     </body>
