@@ -28,8 +28,8 @@
             <div class="collapse navbar-collapse pe-5" id="mainNavbar">
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link active text-white" href="bi.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link text-white" href="#programs">Programs</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="bi.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="bi.html#programs">Programs</a></li>
                     <li class="nav-item"><a class="nav-link text-white" href="contacts.html">Contact</a></li>
     
                     <li class="nav-item dropdown">
@@ -112,18 +112,24 @@
     </div>
 
     <!-- MY PROGRESS -->
-    <div class="col-12">
-      <div class="card shadow-sm border-0">
-        <div class="card-body">
-          <h5 class="fw-bold">My progress</h5>
-          <p class="small mb-2">Bootstrap exercises completed</p>
-          <div class="progress mb-3" style="height: 22px;">
-            <div class="progress-bar bg-success" role="progressbar" style="width: 70%;">70%</div>
+        
+      <div class="col-12">
+        <div class="card shadow-sm border-0">
+          <div class="card-body">
+            <h5 class="fw-bold">My progress</h5>
+            <p class="small mb-2">Bootstrap exercises completed</p>
+
+            <div class="progress mb-2" style="height: 26px;">
+              <div id="myProgressBar"
+                  class="progress-bar progress-bar-striped progress-bar-animated bg-success"
+                  data-target="70"
+                  style="width: 0%">0%</div>
+            </div>
+
+            <p id="myProgressText" class="small text-muted mb-0">Starting...</p>
           </div>
-          <p class="small text-muted mb-0">Complete the offcanvas exercise to practise your next skill.</p>
         </div>
       </div>
-    </div>
 
   </div>
 </div>
@@ -167,5 +173,26 @@
    
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Animate progress bar
+  const progressBar = document.getElementById('myProgressBar');
+  const progressText = document.getElementById('myProgressText');
+  const targetValue = parseInt(progressBar.getAttribute('data-target'));
+  let currentValue = 0;
+
+  function animateProgress() {
+    if (currentValue < targetValue) {
+      currentValue++;
+      progressBar.style.width = currentValue + '%';
+      progressBar.textContent = currentValue + '%';
+      progressText.textContent = 'Progress: ' + currentValue + '%';
+      requestAnimationFrame(animateProgress);
+    } else {
+      progressText.textContent = 'Completed!';
+    }
+  }
+
+  animateProgress();
+</script>
 </body>
 </html>
